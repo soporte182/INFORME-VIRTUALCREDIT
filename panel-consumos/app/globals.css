@@ -150,3 +150,9 @@ body{margin:0;font-size:16px}button,a,input,textarea{touch-action:manipulation}b
 .selected-period{font-size:20px;font-weight:700;color:#172e35;margin:8px 0}
 
 .monthly-totals{margin-top:28px;padding-top:22px;border-top:1px solid var(--border)}
+
+.detail-tabs .navigation-buttons{background:transparent;gap:10px;padding:4px 0 8px;height:auto;flex-wrap:wrap;justify-content:flex-start}
+.detail-tabs .navigation-buttons [data-slot=tabs-trigger]{height:auto;min-height:42px;flex:0 1 auto;padding:10px 17px!important;border:1px solid #c7d8d5;border-radius:10px;background:#fff;color:#315953;font-weight:600;box-shadow:0 3px 7px rgba(18,62,64,.12);transition:background-color .15s,box-shadow .15s,border-color .15s}
+.detail-tabs .navigation-buttons [data-slot=tabs-trigger]:hover{background:#edf7f3;border-color:#70a99f;box-shadow:0 4px 10px rgba(18,62,64,.18)}
+.detail-tabs .navigation-buttons [data-slot=tabs-trigger][data-active],.detail-tabs .navigation-buttons [data-slot=tabs-trigger][aria-selected=true]{background:#126962;color:#fff;border-color:#0d5953;box-shadow:0 4px 10px rgba(18,105,98,.25)}
+.detail-tabs .navigation-buttons [data-slot=tabs-trigger]::after{display:none}
