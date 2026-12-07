@@ -156,3 +156,5 @@ body{margin:0;font-size:16px}button,a,input,textarea{touch-action:manipulation}b
 .detail-tabs .navigation-buttons [data-slot=tabs-trigger]:hover{background:#edf7f3;border-color:#70a99f;box-shadow:0 4px 10px rgba(18,62,64,.18)}
 .detail-tabs .navigation-buttons [data-slot=tabs-trigger][data-active],.detail-tabs .navigation-buttons [data-slot=tabs-trigger][aria-selected=true]{background:#126962;color:#fff;border-color:#0d5953;box-shadow:0 4px 10px rgba(18,105,98,.25)}
 .detail-tabs .navigation-buttons [data-slot=tabs-trigger]::after{display:none}
+
+.section-toolbar .filters>button{min-height:46px;font-size:16px;padding:10px 16px;min-width:200px}
