@@ -98,17 +98,6 @@ export default function Colombia({
     <section className="panel">
       <h3>Mapa de colocación · Bolsa vigente</h3>
       <p>Marzo 2026 – febrero 2027 · Deudor + codeudor</p>
-      <div className="geo-summary">
-        <div>
-          Consumos seleccionados<b>{fmt(total)}</b>
-        </div>
-        <div>
-          Con departamento<b>{fmt(total - sum(missing))}</b>
-        </div>
-        <div>
-          Sin ubicar<b>{fmt(sum(missing))}</b>
-        </div>
-      </div>
       <p>
         Selecciona un departamento en el mapa o en la lista para ver sus
         entidades. Los tonos más oscuros indican mayor consumo. Los porcentajes
