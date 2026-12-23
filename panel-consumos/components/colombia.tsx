@@ -75,7 +75,7 @@ export default function Colombia({
       key,
       prev && prev.zone !== zone
         ? { city: 'Revisar departamentos' }
-        : { city: CIUDAD.trim(), zone },
+        : { city: CIUDAD.trim().toLocaleUpperCase('es-CO'), zone },
     );
   }
   const entries = rows
