@@ -18,11 +18,9 @@ const aliases: Record<string, string> = {
 const fmt = (v: number) => v.toLocaleString('es-CO');
 export default function Colombia({
   rows,
-  consumed,
   source,
 }: {
   rows: Row[];
-  consumed: number;
   source: unknown;
 }) {
   const [locations, setLocations] = useState<LocationRow[]>([]);
@@ -101,9 +99,6 @@ export default function Colombia({
       <h3>Mapa de colocación · Bolsa vigente</h3>
       <p>Marzo 2026 – febrero 2027 · Deudor + codeudor</p>
       <div className="geo-summary">
-        <div>
-          Consumo de la bolsa<b>{fmt(consumed)} de 15.000</b>
-        </div>
         <div>
           Consumos seleccionados<b>{fmt(total)}</b>
         </div>
