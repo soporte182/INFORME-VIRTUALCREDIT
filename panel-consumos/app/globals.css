@@ -158,3 +158,9 @@ body{margin:0;font-size:16px}button,a,input,textarea{touch-action:manipulation}b
 .detail-tabs .navigation-buttons [data-slot=tabs-trigger]::after{display:none}
 
 .section-toolbar .filters>button{min-height:46px;font-size:16px;padding:10px 16px;min-width:200px}
+.geo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin:20px 0}
+.geo-row{display:flex;align-items:center;gap:10px;width:100%;padding:8px;border-bottom:1px solid #dae5e6;font-size:14px;cursor:pointer;text-align:left}
+.geo-row[aria-pressed=true],.geo-row:hover{background:#edf7f3}
+.geo-row small{min-width:55px;text-align:right}
+.geo-summary{display:flex;flex-wrap:wrap;gap:16px;background:#edf7f3;border-radius:12px;padding:16px;margin:16px 0;color:#315664;font-size:13px}
+.geo-summary>div{flex:1 1 150px}.geo-summary b{display:block;color:#095d54;font-size:21px}

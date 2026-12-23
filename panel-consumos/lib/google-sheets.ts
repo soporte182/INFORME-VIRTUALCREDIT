@@ -4,7 +4,7 @@ import {Month, validateMonth} from './model';
 export const sheetConfig = {csvUrl: 'https://docs.google.com/spreadsheets/d/1XjIdZBhhumkNUQ11slvYyxNHHfL7zY70/export?format=csv&gid=209671180', editUrl: 'https://docs.google.com/spreadsheets/d/1XjIdZBhhumkNUQ11slvYyxNHHfL7zY70/edit#gid=209671180'};
 export const sheetsEnabled = Boolean(sheetConfig.csvUrl);
 
-export function parseSheetCsv(text: string): Month[] {
+export function csvRows(text: string) {
  const records: string[][] = []; let row: string[] = [], cell = '', quoted = false;
  for(let i=0;i<text.length;i++) {
   const c=text[i];
@@ -16,6 +16,8 @@ export function parseSheetCsv(text: string): Month[] {
  }
  if(quoted)throw Error('Hay una celda con comillas sin cerrar en la hoja.');
  if(cell || row.length){row.push(cell);records.push(row);}
+ return records;
+} export function parseSheetCsv(text:string):Month[]{ const records=csvRows(text);
  const clean=(s:string)=>s.replace(/^\uFEFF/,'').trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const headers=(records.shift()??[]).map(clean);
  const aliases=[['entidad'],['deudor','analisis deudor'],['codeudor','analisis codeudor'],['validacion de identidad','validacion identidad'],['campanas'],['mensajes']];
@@ -45,3 +47,4 @@ export async function readGoogleSheet(): Promise<Month[]> {
  if(!response.ok)throw Error('No se pudo leer la hoja publicada.');
  return parseSheetCsv(await response.text());
 }
+
